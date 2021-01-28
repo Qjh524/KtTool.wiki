@@ -13,5 +13,5 @@ Add it in your root build.gradle at the end of repositories:
 Step 2. Add the dependency
 
 	dependencies {
-	        implementation 'com.github.Qjh524:KtTool:Tag'
+	        implementation 'com.github.Qjh524:KtTool:1.0.0'
 	}
